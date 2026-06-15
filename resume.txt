@@ -1,0 +1,5 @@
+Python
+FastAPI
+Machine Learning
+SQL
+Git
